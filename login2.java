@@ -46,8 +46,8 @@ public class login2 extends JFrame{
                     login2.this.dispose();
                     SwingUtilities.getWindowAncestor(button5).dispose();
 
-                } else {
-                    error.setText("Invalid Username or password.");
+             } else {
+                    JOptionPane.showMessageDialog(login2.this, "Invalid Username or password." +"\n               Try Again!!");
 
                 }
             }
